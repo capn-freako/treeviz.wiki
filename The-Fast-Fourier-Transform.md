@@ -2,4 +2,5 @@ The Fast Fourier Transform (FFT) is an optimized implementation of the more gene
 
 The DFT is defined, as follows:
 
-![DFT Equation](wiki_images/Eqn_DFT.gif)
+![DFT Equation](https://github.com/capn-freako/treeviz/blob/master/wiki_images/Eqn_DFT.gif)
+
