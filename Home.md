@@ -2,7 +2,7 @@ Welcome to the treeviz wiki!
 
 ## Contents
 - [Introduction](#introduction)
-- [Getting Started](#getting-started)
+- [Getting Started](https://github.com/capn-freako/treeviz/wiki/Getting-Started)
 
 ## Introduction
 The _TreeViz_ project started as an attempt to automate the drawing of certain diagrams, which show the flow of data through various different implementations of the Fast Fourier Transform (FFT) computation. It has since grown into an attempt to automate the search for more efficient implementations of the FFT computation in massively parallel programmable hardware, using the _Circat_ / _Lambda-CCC_ machinery of Conal Elliott. As such, the development of TreeViz has become intimately intertwined with the development of Conal's machinery. In fact, it was Conal's talk on increasing the efficiency of implementation of parallel scan that prompted Dave to start the TreeViz project.
