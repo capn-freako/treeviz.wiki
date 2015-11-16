@@ -2,6 +2,4 @@ The Fast Fourier Transform (FFT) is an optimized implementation of the more gene
 
 The DFT is defined, as follows:
 
-$
-\sum{n=0}{N-1}n
-$
+![DFT Equation](wiki_images/Eqn_DFT.gif)
