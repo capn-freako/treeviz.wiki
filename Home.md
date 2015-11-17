@@ -14,7 +14,7 @@ The approximate time line of events, which conspired to launch and then steer th
 |:----------:|:----|
 |Oct 24, 2013|Conal delivers his [parallel scan talk](http://conal.net/talks/understanding-parallel-scan.pdf) at the [Mtn. View Haskell Meetup](http://www.meetup.com/haskellhackersathackerdojo/).|
 |Nov  8, 2013|Dave posts the first release of _TreeViz_ to GitHub.                  |
-|Feb  1, 2014|Dave delivers _Visualizing Computation Decomposition_ talk at the Mtn. View Haskell Meetup.|
+|Feb  1, 2014|Dave delivers [_Visualizing Computation Decomposition_](https://github.com/capn-freako/treeviz/blob/master/talks/Visualizing_Decomposition.pdf) talk at the Mtn. View Haskell Meetup.|
 |Jan  1, 2015|Dave & Conal begin exploring the use of Conal's _LambdaCCC_ / _Circat_ machinery to explore FFT computation.|
 |Oct 15, 2015|Dave delivers [_FFT via Circat_](https://github.com/capn-freako/treeviz/blob/master/talks/FFT_via_Circat.pdf) talk at the Mtn. View Haskell Meetup.|
 |Nov 12, 2015|Dave delivers [_FFT via Circat 2_](https://github.com/capn-freako/treeviz/blob/master/talks/FFT_via_Circat_2.pdf) talk at the San Francisco Haskell Meetup.|
