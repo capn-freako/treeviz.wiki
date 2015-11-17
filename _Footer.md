@@ -1,1 +1,1 @@
-&copy; 2015 David Banas  [License]()  [Contact](mailto:capn.freako@gmail.com)
+&copy; 2015 David Banas  [License](https://github.com/capn-freako/treeviz/blob/master/LICENSE)  [Contact](mailto:capn.freako@gmail.com)
