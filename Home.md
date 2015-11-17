@@ -18,4 +18,4 @@ The approximate time line of events, which conspired to launch and then steer th
 |Jan  1, 2015|Dave & Conal begin exploring the use of Conal's _LambdaCCC_ / _Circat_ machinery to explore FFT computation.|
 |Oct 15, 2015|Dave delivers [_FFT via Circat_](https://github.com/capn-freako/treeviz/blob/master/talks/FFT_via_Circat.pdf) talk at the Mtn. View Haskell Meetup.|
 |Nov 12, 2015|Dave delivers [_FFT via Circat 2_](https://github.com/capn-freako/treeviz/blob/master/talks/FFT_via_Circat_2.pdf) talk at the San Francisco Haskell Meetup.|
-|Nov 13, 2015|Ryan Orendorff joins the effort, interested in extending the work to _non-uniform_ FFT calculations, very useful in medical imaging.|
+|Nov 13, 2015|Ryan Orendorff joins the effort, interested in extending the work to [_non-uniform_ FFT calculations](http://people.ee.duke.edu/~qhliu/Presentations/NUFFT_UMD_2004.pdf), very useful in medical imaging.|
