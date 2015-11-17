@@ -1,1 +1,1 @@
-_TreeViz_ project wiki.
+&copy; 2015 David Banas  [License]()  [Contact](mailto:capn.freako@gmail.com)
