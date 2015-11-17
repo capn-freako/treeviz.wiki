@@ -6,7 +6,7 @@ The DFT is defined, as follows:
 
 By splitting the sum, above, into two parts: taking the even and odd members of the original list, respectively, we get:
 
-![FFT Equation 1](https://github.com/capn-freako/treeviz/blob/master/wiki_images/Eqn_FFT_1.gif)
+![FFT Equation 1](https://github.com/capn-freako/treeviz/blob/master/wiki_images/Eqn_FFT_1.png)
 
 which can be rewritten (by a simple change of variable):
 
