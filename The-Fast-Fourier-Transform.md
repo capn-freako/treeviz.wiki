@@ -4,3 +4,11 @@ The DFT is defined, as follows:
 
 ![DFT Equation](https://github.com/capn-freako/treeviz/blob/master/wiki_images/Eqn_DFT.gif)
 
+By splitting the sum, above, into two parts: taking the even and odd members of the original list, respectively, we get:
+
+![FFT Equation 1](https://github.com/capn-freako/treeviz/blob/master/wiki_images/Eqn_FFT_1.gif)
+
+which can be rewritten (by a simple change of variable):
+
+![FFT Equation 2](https://github.com/capn-freako/treeviz/blob/master/wiki_images/Eqn_FFT_2.gif)
+
