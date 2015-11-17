@@ -11,7 +11,7 @@ The _TreeViz_ project started as an attempt to automate the drawing of certain d
 The following figure shows some example output from TreeViz.
 
 ![Tree image](https://github.com/capn-freako/treeviz/blob/master/wiki_images/tree.png)
-![Legend image]()
+![Legend image](https://github.com/capn-freako/treeviz/blob/master/wiki_images/legend.png)
 
 The approximate time line of events, which conspired to launch and then steer the TreeViz project, is as follows:
 
