@@ -22,7 +22,11 @@ and then executing the following command:
   `git clone <your paste command> <RETURN>`
 
 1. Move into your newly created _treeviz_ directory:  
-`cd treeviz`
+  `cd treeviz`
+
+1. Get your Stack environment set up:  
+  `stack setup`
+
 
 ## General Information, Background, and Philosophy
 
